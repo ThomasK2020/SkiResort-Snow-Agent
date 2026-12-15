@@ -33,8 +33,9 @@ Automated Swiss Ski Resort Snow Radar driven by modular `SOW/*.md` specification
    ```bash
    python3 ~/data/AI-workspace/SkiResort-Snow-Agent/SkiResort-snow-watch/snow_radar.py
    ```
-4. **Reset workspace**:
+4. **Reset / Rollback workspace**:
    ```bash
-   ./reset_snow_demo.sh            # Resets config/code while preserving extra SOW/*.md files
+   ./reset_snow_demo.sh             # Resets config/code while preserving extra SOW/*.md files
    ./reset_snow_demo.sh --purge-sow # Full clean reset from .template-snow-watch/
+   git reset --hard v2.0-demo-ready # Rollback repo & code to clean demo baseline
    ```
