@@ -3,7 +3,6 @@
   "model": "lemonade/Qwen3-Coder-30B-A3B-Instruct-GGUF",
   "instructions": [
     "AGENTS.md",
-    "SOW/SOW_01_ZURICH_SNOW_RADAR.md",
-    "SOW/SOW_02_VALAIS_ALPS_LIVE_WEBCAMS.md"
+    "SOW/*.md"
   ]
 }
